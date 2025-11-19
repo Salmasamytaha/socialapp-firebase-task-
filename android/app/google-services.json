@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "181154835946",
+    "project_id": "socialapp-4decd",
+    "storage_bucket": "socialapp-4decd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181154835946:android:2fadde11fa137b4f039693",
+        "android_client_info": {
+          "package_name": "com.example.socialapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxll5ihZDWT_Av4y1MBwWjXvwTJHzGZi8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
